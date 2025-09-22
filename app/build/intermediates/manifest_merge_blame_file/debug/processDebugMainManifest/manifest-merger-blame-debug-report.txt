@@ -1,0 +1,188 @@
+1<?xml version="1.0" encoding="utf-8"?>
+2<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+3    package="com.dotpesa.app"
+4    android:versionCode="1"
+5    android:versionName="1.0" >
+6
+7    <uses-sdk
+8        android:minSdkVersion="26"
+9        android:targetSdkVersion="35" />
+10
+11    <uses-permission android:name="android.permission.INTERNET" />
+11-->/home/mahuthu/Desktop/DotPESA_Kotlin_Project/app/src/main/AndroidManifest.xml:2:5-66
+11-->/home/mahuthu/Desktop/DotPESA_Kotlin_Project/app/src/main/AndroidManifest.xml:2:22-64
+12    <uses-permission android:name="android.permission.RECEIVE_SMS" />
+12-->/home/mahuthu/Desktop/DotPESA_Kotlin_Project/app/src/main/AndroidManifest.xml:3:5-69
+12-->/home/mahuthu/Desktop/DotPESA_Kotlin_Project/app/src/main/AndroidManifest.xml:3:22-67
+13    <uses-permission android:name="android.permission.READ_SMS" />
+13-->/home/mahuthu/Desktop/DotPESA_Kotlin_Project/app/src/main/AndroidManifest.xml:4:5-66
+13-->/home/mahuthu/Desktop/DotPESA_Kotlin_Project/app/src/main/AndroidManifest.xml:4:22-64
+14    <uses-permission android:name="android.permission.READ_CALL_LOG" />
+14-->/home/mahuthu/Desktop/DotPESA_Kotlin_Project/app/src/main/AndroidManifest.xml:5:5-71
+14-->/home/mahuthu/Desktop/DotPESA_Kotlin_Project/app/src/main/AndroidManifest.xml:5:22-69
+15    <uses-permission android:name="android.permission.READ_PHONE_STATE" />
+15-->/home/mahuthu/Desktop/DotPESA_Kotlin_Project/app/src/main/AndroidManifest.xml:6:5-74
+15-->/home/mahuthu/Desktop/DotPESA_Kotlin_Project/app/src/main/AndroidManifest.xml:6:22-72
+16    <uses-permission android:name="android.permission.ANSWER_PHONE_CALLS" />
+16-->/home/mahuthu/Desktop/DotPESA_Kotlin_Project/app/src/main/AndroidManifest.xml:7:5-76
+16-->/home/mahuthu/Desktop/DotPESA_Kotlin_Project/app/src/main/AndroidManifest.xml:7:22-74
+17    <uses-permission android:name="android.permission.FOREGROUND_SERVICE" />
+17-->/home/mahuthu/Desktop/DotPESA_Kotlin_Project/app/src/main/AndroidManifest.xml:8:5-76
+17-->/home/mahuthu/Desktop/DotPESA_Kotlin_Project/app/src/main/AndroidManifest.xml:8:22-74
+18    <uses-permission android:name="android.permission.FOREGROUND_SERVICE_DATA_SYNC" />
+18-->/home/mahuthu/Desktop/DotPESA_Kotlin_Project/app/src/main/AndroidManifest.xml:9:5-86
+18-->/home/mahuthu/Desktop/DotPESA_Kotlin_Project/app/src/main/AndroidManifest.xml:9:22-84
+19    <uses-permission android:name="android.permission.FOREGROUND_SERVICE_PHONE_CALL" />
+19-->/home/mahuthu/Desktop/DotPESA_Kotlin_Project/app/src/main/AndroidManifest.xml:10:5-87
+19-->/home/mahuthu/Desktop/DotPESA_Kotlin_Project/app/src/main/AndroidManifest.xml:10:22-85
+20
+21    <uses-feature
+21-->/home/mahuthu/Desktop/DotPESA_Kotlin_Project/app/src/main/AndroidManifest.xml:11:5-88
+22        android:name="android.hardware.telephony"
+22-->/home/mahuthu/Desktop/DotPESA_Kotlin_Project/app/src/main/AndroidManifest.xml:11:19-60
+23        android:required="false" />
+23-->/home/mahuthu/Desktop/DotPESA_Kotlin_Project/app/src/main/AndroidManifest.xml:11:61-85
+24
+25    <permission
+25-->[androidx.core:core:1.13.1] /home/mahuthu/.gradle/caches/8.10/transforms/4e35a915f76daa5cbd1005eff45607a9/transformed/core-1.13.1/AndroidManifest.xml:22:5-24:47
+26        android:name="com.dotpesa.app.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+26-->[androidx.core:core:1.13.1] /home/mahuthu/.gradle/caches/8.10/transforms/4e35a915f76daa5cbd1005eff45607a9/transformed/core-1.13.1/AndroidManifest.xml:23:9-81
+27        android:protectionLevel="signature" />
+27-->[androidx.core:core:1.13.1] /home/mahuthu/.gradle/caches/8.10/transforms/4e35a915f76daa5cbd1005eff45607a9/transformed/core-1.13.1/AndroidManifest.xml:24:9-44
+28
+29    <uses-permission android:name="com.dotpesa.app.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION" />
+29-->[androidx.core:core:1.13.1] /home/mahuthu/.gradle/caches/8.10/transforms/4e35a915f76daa5cbd1005eff45607a9/transformed/core-1.13.1/AndroidManifest.xml:26:5-97
+29-->[androidx.core:core:1.13.1] /home/mahuthu/.gradle/caches/8.10/transforms/4e35a915f76daa5cbd1005eff45607a9/transformed/core-1.13.1/AndroidManifest.xml:26:22-94
+30
+31    <application
+31-->/home/mahuthu/Desktop/DotPESA_Kotlin_Project/app/src/main/AndroidManifest.xml:14:5-34:19
+32        android:name="com.dotpesa.app.DotPesaApp"
+32-->/home/mahuthu/Desktop/DotPESA_Kotlin_Project/app/src/main/AndroidManifest.xml:15:9-35
+33        android:allowBackup="true"
+33-->/home/mahuthu/Desktop/DotPESA_Kotlin_Project/app/src/main/AndroidManifest.xml:16:9-35
+34        android:appComponentFactory="androidx.core.app.CoreComponentFactory"
+34-->[androidx.core:core:1.13.1] /home/mahuthu/.gradle/caches/8.10/transforms/4e35a915f76daa5cbd1005eff45607a9/transformed/core-1.13.1/AndroidManifest.xml:28:18-86
+35        android:debuggable="true"
+36        android:extractNativeLibs="false"
+37        android:icon="@mipmap/ic_launcher"
+37-->/home/mahuthu/Desktop/DotPESA_Kotlin_Project/app/src/main/AndroidManifest.xml:18:9-43
+38        android:label="@string/app_name"
+38-->/home/mahuthu/Desktop/DotPESA_Kotlin_Project/app/src/main/AndroidManifest.xml:17:9-41
+39        android:roundIcon="@mipmap/ic_launcher_round"
+39-->/home/mahuthu/Desktop/DotPESA_Kotlin_Project/app/src/main/AndroidManifest.xml:19:9-54
+40        android:theme="@style/Theme.DotPESA" >
+40-->/home/mahuthu/Desktop/DotPESA_Kotlin_Project/app/src/main/AndroidManifest.xml:20:9-45
+41
+42        <!-- <activity android:name=".SplashActivity" android:exported="true" android:theme="@style/Theme.DotPESA.Splash"> -->
+43        <!-- <intent-filter> -->
+44        <!-- <action android:name="android.intent.action.MAIN"/> -->
+45        <!-- <category android:name="android.intent.category.LAUNCHER"/> -->
+46        <!-- </intent-filter> -->
+47        <!-- </activity> -->
+48        <activity
+48-->/home/mahuthu/Desktop/DotPESA_Kotlin_Project/app/src/main/AndroidManifest.xml:27:9-74
+49            android:name="com.dotpesa.app.MainActivity"
+49-->/home/mahuthu/Desktop/DotPESA_Kotlin_Project/app/src/main/AndroidManifest.xml:27:19-47
+50            android:exported="true" />
+50-->/home/mahuthu/Desktop/DotPESA_Kotlin_Project/app/src/main/AndroidManifest.xml:27:48-71
+51
+52        <service
+52-->/home/mahuthu/Desktop/DotPESA_Kotlin_Project/app/src/main/AndroidManifest.xml:28:9-141
+53            android:name="com.dotpesa.app.service.ForegroundSyncService"
+53-->/home/mahuthu/Desktop/DotPESA_Kotlin_Project/app/src/main/AndroidManifest.xml:28:18-63
+54            android:exported="false"
+54-->/home/mahuthu/Desktop/DotPESA_Kotlin_Project/app/src/main/AndroidManifest.xml:28:64-88
+55            android:foregroundServiceType="dataSync|phoneCall" />
+55-->/home/mahuthu/Desktop/DotPESA_Kotlin_Project/app/src/main/AndroidManifest.xml:28:89-139
+56
+57        <receiver
+57-->/home/mahuthu/Desktop/DotPESA_Kotlin_Project/app/src/main/AndroidManifest.xml:29:9-33:20
+58            android:name="com.dotpesa.app.receiver.SmsReceiver"
+58-->/home/mahuthu/Desktop/DotPESA_Kotlin_Project/app/src/main/AndroidManifest.xml:29:19-55
+59            android:exported="true" >
+59-->/home/mahuthu/Desktop/DotPESA_Kotlin_Project/app/src/main/AndroidManifest.xml:29:56-79
+60            <intent-filter>
+60-->/home/mahuthu/Desktop/DotPESA_Kotlin_Project/app/src/main/AndroidManifest.xml:30:13-32:29
+61                <action android:name="android.provider.Telephony.SMS_RECEIVED" />
+61-->/home/mahuthu/Desktop/DotPESA_Kotlin_Project/app/src/main/AndroidManifest.xml:31:17-81
+61-->/home/mahuthu/Desktop/DotPESA_Kotlin_Project/app/src/main/AndroidManifest.xml:31:25-79
+62            </intent-filter>
+63        </receiver>
+64
+65        <provider
+65-->[androidx.emoji2:emoji2:1.3.0] /home/mahuthu/.gradle/caches/8.10/transforms/76ae144321ef9e0c2a1baaa7cfcfeace/transformed/jetified-emoji2-1.3.0/AndroidManifest.xml:24:9-32:20
+66            android:name="androidx.startup.InitializationProvider"
+66-->[androidx.emoji2:emoji2:1.3.0] /home/mahuthu/.gradle/caches/8.10/transforms/76ae144321ef9e0c2a1baaa7cfcfeace/transformed/jetified-emoji2-1.3.0/AndroidManifest.xml:25:13-67
+67            android:authorities="com.dotpesa.app.androidx-startup"
+67-->[androidx.emoji2:emoji2:1.3.0] /home/mahuthu/.gradle/caches/8.10/transforms/76ae144321ef9e0c2a1baaa7cfcfeace/transformed/jetified-emoji2-1.3.0/AndroidManifest.xml:26:13-68
+68            android:exported="false" >
+68-->[androidx.emoji2:emoji2:1.3.0] /home/mahuthu/.gradle/caches/8.10/transforms/76ae144321ef9e0c2a1baaa7cfcfeace/transformed/jetified-emoji2-1.3.0/AndroidManifest.xml:27:13-37
+69            <meta-data
+69-->[androidx.emoji2:emoji2:1.3.0] /home/mahuthu/.gradle/caches/8.10/transforms/76ae144321ef9e0c2a1baaa7cfcfeace/transformed/jetified-emoji2-1.3.0/AndroidManifest.xml:29:13-31:52
+70                android:name="androidx.emoji2.text.EmojiCompatInitializer"
+70-->[androidx.emoji2:emoji2:1.3.0] /home/mahuthu/.gradle/caches/8.10/transforms/76ae144321ef9e0c2a1baaa7cfcfeace/transformed/jetified-emoji2-1.3.0/AndroidManifest.xml:30:17-75
+71                android:value="androidx.startup" />
+71-->[androidx.emoji2:emoji2:1.3.0] /home/mahuthu/.gradle/caches/8.10/transforms/76ae144321ef9e0c2a1baaa7cfcfeace/transformed/jetified-emoji2-1.3.0/AndroidManifest.xml:31:17-49
+72            <meta-data
+72-->[androidx.lifecycle:lifecycle-process:2.8.6] /home/mahuthu/.gradle/caches/8.10/transforms/5b5d8db20f3dad2d26551100341f38e1/transformed/jetified-lifecycle-process-2.8.6/AndroidManifest.xml:29:13-31:52
+73                android:name="androidx.lifecycle.ProcessLifecycleInitializer"
+73-->[androidx.lifecycle:lifecycle-process:2.8.6] /home/mahuthu/.gradle/caches/8.10/transforms/5b5d8db20f3dad2d26551100341f38e1/transformed/jetified-lifecycle-process-2.8.6/AndroidManifest.xml:30:17-78
+74                android:value="androidx.startup" />
+74-->[androidx.lifecycle:lifecycle-process:2.8.6] /home/mahuthu/.gradle/caches/8.10/transforms/5b5d8db20f3dad2d26551100341f38e1/transformed/jetified-lifecycle-process-2.8.6/AndroidManifest.xml:31:17-49
+75            <meta-data
+75-->[androidx.profileinstaller:profileinstaller:1.3.1] /home/mahuthu/.gradle/caches/8.10/transforms/f9a413b3ddfa20ba0f2be8094ccb08be/transformed/jetified-profileinstaller-1.3.1/AndroidManifest.xml:29:13-31:52
+76                android:name="androidx.profileinstaller.ProfileInstallerInitializer"
+76-->[androidx.profileinstaller:profileinstaller:1.3.1] /home/mahuthu/.gradle/caches/8.10/transforms/f9a413b3ddfa20ba0f2be8094ccb08be/transformed/jetified-profileinstaller-1.3.1/AndroidManifest.xml:30:17-85
+77                android:value="androidx.startup" />
+77-->[androidx.profileinstaller:profileinstaller:1.3.1] /home/mahuthu/.gradle/caches/8.10/transforms/f9a413b3ddfa20ba0f2be8094ccb08be/transformed/jetified-profileinstaller-1.3.1/AndroidManifest.xml:31:17-49
+78        </provider>
+79
+80        <service
+80-->[androidx.room:room-runtime:2.6.1] /home/mahuthu/.gradle/caches/8.10/transforms/74f0877cc5f8ecb85030a920aaea2be3/transformed/room-runtime-2.6.1/AndroidManifest.xml:24:9-28:63
+81            android:name="androidx.room.MultiInstanceInvalidationService"
+81-->[androidx.room:room-runtime:2.6.1] /home/mahuthu/.gradle/caches/8.10/transforms/74f0877cc5f8ecb85030a920aaea2be3/transformed/room-runtime-2.6.1/AndroidManifest.xml:25:13-74
+82            android:directBootAware="true"
+82-->[androidx.room:room-runtime:2.6.1] /home/mahuthu/.gradle/caches/8.10/transforms/74f0877cc5f8ecb85030a920aaea2be3/transformed/room-runtime-2.6.1/AndroidManifest.xml:26:13-43
+83            android:exported="false" />
+83-->[androidx.room:room-runtime:2.6.1] /home/mahuthu/.gradle/caches/8.10/transforms/74f0877cc5f8ecb85030a920aaea2be3/transformed/room-runtime-2.6.1/AndroidManifest.xml:27:13-37
+84
+85        <receiver
+85-->[androidx.profileinstaller:profileinstaller:1.3.1] /home/mahuthu/.gradle/caches/8.10/transforms/f9a413b3ddfa20ba0f2be8094ccb08be/transformed/jetified-profileinstaller-1.3.1/AndroidManifest.xml:34:9-52:20
+86            android:name="androidx.profileinstaller.ProfileInstallReceiver"
+86-->[androidx.profileinstaller:profileinstaller:1.3.1] /home/mahuthu/.gradle/caches/8.10/transforms/f9a413b3ddfa20ba0f2be8094ccb08be/transformed/jetified-profileinstaller-1.3.1/AndroidManifest.xml:35:13-76
+87            android:directBootAware="false"
+87-->[androidx.profileinstaller:profileinstaller:1.3.1] /home/mahuthu/.gradle/caches/8.10/transforms/f9a413b3ddfa20ba0f2be8094ccb08be/transformed/jetified-profileinstaller-1.3.1/AndroidManifest.xml:36:13-44
+88            android:enabled="true"
+88-->[androidx.profileinstaller:profileinstaller:1.3.1] /home/mahuthu/.gradle/caches/8.10/transforms/f9a413b3ddfa20ba0f2be8094ccb08be/transformed/jetified-profileinstaller-1.3.1/AndroidManifest.xml:37:13-35
+89            android:exported="true"
+89-->[androidx.profileinstaller:profileinstaller:1.3.1] /home/mahuthu/.gradle/caches/8.10/transforms/f9a413b3ddfa20ba0f2be8094ccb08be/transformed/jetified-profileinstaller-1.3.1/AndroidManifest.xml:38:13-36
+90            android:permission="android.permission.DUMP" >
+90-->[androidx.profileinstaller:profileinstaller:1.3.1] /home/mahuthu/.gradle/caches/8.10/transforms/f9a413b3ddfa20ba0f2be8094ccb08be/transformed/jetified-profileinstaller-1.3.1/AndroidManifest.xml:39:13-57
+91            <intent-filter>
+91-->[androidx.profileinstaller:profileinstaller:1.3.1] /home/mahuthu/.gradle/caches/8.10/transforms/f9a413b3ddfa20ba0f2be8094ccb08be/transformed/jetified-profileinstaller-1.3.1/AndroidManifest.xml:40:13-42:29
+92                <action android:name="androidx.profileinstaller.action.INSTALL_PROFILE" />
+92-->[androidx.profileinstaller:profileinstaller:1.3.1] /home/mahuthu/.gradle/caches/8.10/transforms/f9a413b3ddfa20ba0f2be8094ccb08be/transformed/jetified-profileinstaller-1.3.1/AndroidManifest.xml:41:17-91
+92-->[androidx.profileinstaller:profileinstaller:1.3.1] /home/mahuthu/.gradle/caches/8.10/transforms/f9a413b3ddfa20ba0f2be8094ccb08be/transformed/jetified-profileinstaller-1.3.1/AndroidManifest.xml:41:25-88
+93            </intent-filter>
+94            <intent-filter>
+94-->[androidx.profileinstaller:profileinstaller:1.3.1] /home/mahuthu/.gradle/caches/8.10/transforms/f9a413b3ddfa20ba0f2be8094ccb08be/transformed/jetified-profileinstaller-1.3.1/AndroidManifest.xml:43:13-45:29
+95                <action android:name="androidx.profileinstaller.action.SKIP_FILE" />
+95-->[androidx.profileinstaller:profileinstaller:1.3.1] /home/mahuthu/.gradle/caches/8.10/transforms/f9a413b3ddfa20ba0f2be8094ccb08be/transformed/jetified-profileinstaller-1.3.1/AndroidManifest.xml:44:17-85
+95-->[androidx.profileinstaller:profileinstaller:1.3.1] /home/mahuthu/.gradle/caches/8.10/transforms/f9a413b3ddfa20ba0f2be8094ccb08be/transformed/jetified-profileinstaller-1.3.1/AndroidManifest.xml:44:25-82
+96            </intent-filter>
+97            <intent-filter>
+97-->[androidx.profileinstaller:profileinstaller:1.3.1] /home/mahuthu/.gradle/caches/8.10/transforms/f9a413b3ddfa20ba0f2be8094ccb08be/transformed/jetified-profileinstaller-1.3.1/AndroidManifest.xml:46:13-48:29
+98                <action android:name="androidx.profileinstaller.action.SAVE_PROFILE" />
+98-->[androidx.profileinstaller:profileinstaller:1.3.1] /home/mahuthu/.gradle/caches/8.10/transforms/f9a413b3ddfa20ba0f2be8094ccb08be/transformed/jetified-profileinstaller-1.3.1/AndroidManifest.xml:47:17-88
+98-->[androidx.profileinstaller:profileinstaller:1.3.1] /home/mahuthu/.gradle/caches/8.10/transforms/f9a413b3ddfa20ba0f2be8094ccb08be/transformed/jetified-profileinstaller-1.3.1/AndroidManifest.xml:47:25-85
+99            </intent-filter>
+100            <intent-filter>
+100-->[androidx.profileinstaller:profileinstaller:1.3.1] /home/mahuthu/.gradle/caches/8.10/transforms/f9a413b3ddfa20ba0f2be8094ccb08be/transformed/jetified-profileinstaller-1.3.1/AndroidManifest.xml:49:13-51:29
+101                <action android:name="androidx.profileinstaller.action.BENCHMARK_OPERATION" />
+101-->[androidx.profileinstaller:profileinstaller:1.3.1] /home/mahuthu/.gradle/caches/8.10/transforms/f9a413b3ddfa20ba0f2be8094ccb08be/transformed/jetified-profileinstaller-1.3.1/AndroidManifest.xml:50:17-95
+101-->[androidx.profileinstaller:profileinstaller:1.3.1] /home/mahuthu/.gradle/caches/8.10/transforms/f9a413b3ddfa20ba0f2be8094ccb08be/transformed/jetified-profileinstaller-1.3.1/AndroidManifest.xml:50:25-92
+102            </intent-filter>
+103        </receiver>
+104    </application>
+105
+106</manifest>

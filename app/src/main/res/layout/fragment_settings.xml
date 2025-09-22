@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android" android:layout_width="match_parent" android:layout_height="match_parent">
+  <LinearLayout android:orientation="vertical" android:padding="16dp" android:layout_width="match_parent" android:layout_height="wrap_content">
+    <EditText android:id="@+id/editUrl" android:layout_width="match_parent" android:layout_height="wrap_content" android:hint="Server URL"/>
+    <EditText android:id="@+id/editSmsSender" android:layout_width="match_parent" android:layout_height="wrap_content" android:hint="SMS Sender (optional)"/>
+    <CheckBox android:id="@+id/checkEnableSenderFilter" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Enable SMS Sender Filter"/>
+    <EditText android:id="@+id/editBranchId" android:layout_width="match_parent" android:layout_height="wrap_content" android:hint="Branch ID"/>
+    <EditText android:id="@+id/editModemId" android:layout_width="match_parent" android:layout_height="wrap_content" android:hint="Modem ID"/>
+    <EditText android:id="@+id/editSyncInterval" android:layout_width="match_parent" android:layout_height="wrap_content" android:hint="Sync interval (seconds)" android:inputType="number"/>
+    <Switch android:id="@+id/switchShowToasts" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Show sync toasts" android:checked="true"/>
+    <Switch android:id="@+id/switchSmsSoundReceive" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Play sound on SMS receive" android:checked="true"/>
+    <Switch android:id="@+id/switchSmsSoundUpload" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Play sound on SMS upload" android:checked="true"/>
+    <Button android:id="@+id/btnSaveSettings" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Save Settings"/>
+  </LinearLayout>
+</ScrollView>
