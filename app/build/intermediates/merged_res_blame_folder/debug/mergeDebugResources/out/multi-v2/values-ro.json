@@ -1,7 +1,7 @@
 {
     "logs": [
         {
-            "outputFile": "com.dotpesa.app-mergeDebugResources-38:/values-ro/values-ro.xml",
+            "outputFile": "com.dotpesa.app-mergeDebugResources-39:/values-ro/values-ro.xml",
             "map": [
                 {
                     "source": "/home/mahuthu/.gradle/caches/8.10/transforms/ca00cfa5b0887524a6df2561041f914c/transformed/appcompat-1.7.0/res/values-ro/values-ro.xml",
@@ -18,6 +18,23 @@
                         "startOffsets": "371,494,600,713,797,902,1021,1106,1186,1277,1370,1465,1559,1659,1752,1847,1941,2032,2124,2205,2315,2423,2521,2633,2739,2843,3005,9719",
                         "endColumns": "122,105,112,83,104,118,84,79,90,92,94,93,99,92,94,93,90,91,80,109,107,97,111,105,103,161,100,81",
                         "endOffsets": "489,595,708,792,897,1016,1101,1181,1272,1365,1460,1554,1654,1747,1842,1936,2027,2119,2200,2310,2418,2516,2628,2734,2838,3000,3101,9796"
+                    }
+                },
+                {
+                    "source": "/home/mahuthu/.gradle/caches/8.10/transforms/cceb5d63b7838937d4b2957d3614ed02/transformed/jetified-zxing-android-embedded-4.3.0/res/values-ro/values-ro.xml",
+                    "from": {
+                        "startLines": "2,3,4,5",
+                        "startColumns": "4,4,4,4",
+                        "startOffsets": "55,114,166,275",
+                        "endColumns": "58,51,108,116",
+                        "endOffsets": "109,161,270,387"
+                    },
+                    "to": {
+                        "startLines": "118,119,120,121",
+                        "startColumns": "4,4,4,4",
+                        "startOffsets": "10144,10203,10255,10364",
+                        "endColumns": "58,51,108,116",
+                        "endOffsets": "10198,10250,10359,10476"
                     }
                 },
                 {

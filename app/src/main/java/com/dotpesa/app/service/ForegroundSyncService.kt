@@ -53,7 +53,7 @@ class ForegroundSyncService : Service() {
                 try {
                     val api = RetrofitClient.create(if (baseUrl.isNotBlank()) baseUrl else "https://example.com/")
                     val callUpload = CallUpload(branchId, modemId, c.id, c.callerId, c.callType, c.startTime, c.endTime)
-                    val resp = api.uploadCall(callUpload).execute() // not ideal; stubbed for this skeleton
+                    val resp = api.uploadCall(callUpload)
                     if (resp.isSuccessful) db.callDao().update(c.copy(status = "UPLOADED")) else db.callDao().update(c.copy(status = "FAILED"))
                 } catch (e: Exception) { db.callDao().update(c.copy(status = "FAILED")) }
             }
@@ -65,7 +65,7 @@ class ForegroundSyncService : Service() {
                 try {
                     val api = RetrofitClient.create(if (baseUrl.isNotBlank()) baseUrl else "https://example.com/")
                     val smsUpload = SmsUpload(branchId, modemId, s.id, s.sender, s.message, s.receivedDate)
-                    val resp = api.uploadSms(smsUpload).execute()
+                    val resp = api.uploadSms(smsUpload)
                     if (resp.isSuccessful) {
                         db.smsDao().update(s.copy(status = "UPLOADED", uploadedDate = System.currentTimeMillis()))
                         val prefsLocal = getSharedPreferences("app_settings", MODE_PRIVATE)

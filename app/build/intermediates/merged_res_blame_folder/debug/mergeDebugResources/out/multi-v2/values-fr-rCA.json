@@ -1,7 +1,7 @@
 {
     "logs": [
         {
-            "outputFile": "com.dotpesa.app-mergeDebugResources-38:/values-fr-rCA/values-fr-rCA.xml",
+            "outputFile": "com.dotpesa.app-mergeDebugResources-39:/values-fr-rCA/values-fr-rCA.xml",
             "map": [
                 {
                     "source": "/home/mahuthu/.gradle/caches/8.10/transforms/ca00cfa5b0887524a6df2561041f914c/transformed/appcompat-1.7.0/res/values-fr-rCA/values-fr-rCA.xml",

@@ -1,8 +1,25 @@
 {
     "logs": [
         {
-            "outputFile": "com.dotpesa.app-mergeDebugResources-38:/values-tr/values-tr.xml",
+            "outputFile": "com.dotpesa.app-mergeDebugResources-39:/values-tr/values-tr.xml",
             "map": [
+                {
+                    "source": "/home/mahuthu/.gradle/caches/8.10/transforms/cceb5d63b7838937d4b2957d3614ed02/transformed/jetified-zxing-android-embedded-4.3.0/res/values-tr/values-tr.xml",
+                    "from": {
+                        "startLines": "2,3,4,5",
+                        "startColumns": "4,4,4,4",
+                        "startOffsets": "55,116,166,313",
+                        "endColumns": "60,49,146,119",
+                        "endOffsets": "111,161,308,428"
+                    },
+                    "to": {
+                        "startLines": "117,118,119,120",
+                        "startColumns": "4,4,4,4",
+                        "startOffsets": "9843,9904,9954,10101",
+                        "endColumns": "60,49,146,119",
+                        "endOffsets": "9899,9949,10096,10216"
+                    }
+                },
                 {
                     "source": "/home/mahuthu/.gradle/caches/8.10/transforms/4e35a915f76daa5cbd1005eff45607a9/transformed/core-1.13.1/res/values-tr/values-tr.xml",
                     "from": {

@@ -1,7 +1,7 @@
 {
     "logs": [
         {
-            "outputFile": "com.dotpesa.app-mergeDebugResources-38:/values-h550dp-port-v13/values-h550dp-port-v13.xml",
+            "outputFile": "com.dotpesa.app-mergeDebugResources-39:/values-h550dp-port-v13/values-h550dp-port-v13.xml",
             "map": [
                 {
                     "source": "/home/mahuthu/.gradle/caches/8.10/transforms/97ddca5eb54c7cbdc8c74b277ee9d44a/transformed/material-1.12.0/res/values-h550dp-port-v13/values-h550dp-port-v13.xml",

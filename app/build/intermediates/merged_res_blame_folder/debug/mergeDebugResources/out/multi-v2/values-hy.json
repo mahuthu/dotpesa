@@ -1,7 +1,7 @@
 {
     "logs": [
         {
-            "outputFile": "com.dotpesa.app-mergeDebugResources-38:/values-hy/values-hy.xml",
+            "outputFile": "com.dotpesa.app-mergeDebugResources-39:/values-hy/values-hy.xml",
             "map": [
                 {
                     "source": "/home/mahuthu/.gradle/caches/8.10/transforms/4e35a915f76daa5cbd1005eff45607a9/transformed/core-1.13.1/res/values-hy/values-hy.xml",

@@ -12,6 +12,7 @@ import com.google.android.material.floatingactionbutton.FloatingActionButton
 import com.dotpesa.app.fragments.WebFragment
 import com.dotpesa.app.fragments.CallsFragment
 import com.dotpesa.app.fragments.SmsFragment
+import com.dotpesa.app.service.ForegroundSyncService
 
 class MainActivity : AppCompatActivity() {
     private lateinit var pager: ViewPager2
@@ -24,7 +25,7 @@ class MainActivity : AppCompatActivity() {
         TabLayoutMediator(tabs, pager) { tab, pos -> tab.text = when(pos){0->"Web";1->"Calls";else->"SMS"} }.attach()
         val fab = findViewById<FloatingActionButton>(R.id.fabPushAll)
         fab.setOnClickListener {
-            startService(Intent(this, service.ForegroundSyncService::class.java).apply { action = service.ForegroundSyncService.ACTION_PUSH_ALL_NOW })
+            startService(Intent(this, ForegroundSyncService::class.java).apply { action = ForegroundSyncService.ACTION_PUSH_ALL_NOW })
             val prefs = getSharedPreferences("app_settings", MODE_PRIVATE)
             if (prefs.getBoolean("show_toasts", true)) Toast.makeText(this, "Pushing all calls & SMS...", Toast.LENGTH_SHORT).show()
         }
